@@ -5,7 +5,6 @@ const repoName = process.env.GITHUB_REPOSITORY?.split('/')[1] || 'angelxpress-te
 const basePath = process.env.NODE_ENV === 'production' ? `/${repoName}` : '';
 
 const nextConfig: NextConfig = {
-  output: 'export',
   images: {
     unoptimized: true,
   },
